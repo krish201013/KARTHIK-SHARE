@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1050279427301",
+    "project_id": "karthik-share",
+    "storage_bucket": "karthik-share.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1050279427301:android:c404f0fb0989f07487280c",
+        "android_client_info": {
+          "package_name": "com.karthik.share"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQNLsLGkwUqPHSWJbKkHk-xXCT-6fTQoc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
